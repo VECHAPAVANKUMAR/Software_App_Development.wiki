@@ -1,14 +1,19 @@
 Welcome to the Software_App_Development wiki!
 
+**User Story**
+    
+    Once the user has login then the user will be redirected to search page where user can search for a book in order to make a review or to read the reviews for the searched book.
+ 
 **Search Functionality**
 
-This functionality is designed by V. Pavan Kumar
+    This functionality is designed by V. Pavan Kumar
 
 **Implementation Procedure**
 
-First I have designed the search web page in such a way it consists of form with a search input and a submit button. The method used here is POST. Once user has typed either the book isbn or title or author or published year and clicked on submit buttom then search route will be called and this search route is present in application.py file.
+     First I have designed the search web page in such a way it consists of form with a search input and a submit button. The method used here is POST. Once user has typed either the book isbn or title or author or published year and clicked on submit buttom then search route will be called and this search route is present in application.py file.
 
-When the route is for the search then a function named search will be executed. In this search function I will get the the input typed in search page using request.form.get and then I am formating this input with % on both the ends of input. So, no input will be in the form of
+     When the route is for the search then a function named search will be executed. In this search function I will get the the input typed in search page using request.form.get and then I am formating this input with % on both the ends of input. So, no input will be in the form of
+
            %input% 
 
 From now this formatted string is called as query
@@ -25,4 +30,6 @@ The equivalent SQL statement for the above query is
 
 SELECT * FROM Books WHERE isbn ILIKE query OR title ILIKE query OR author ILIKE query OR year ILIKE query
 
-After getting all the books then I am sending it to another vweb page named Book Page where all these books will be displayed in the form of cards.
+**Book Page UI**
+
+     After getting all the books then I am sending it to another vweb page named Book Page where all these books will be displayed in the form of cards. Where each card consists information like book title and a button named review. On clicking review button user will be able to see as well as read the reviews for that book. 
