@@ -23,13 +23,13 @@ In this project, I will be handling the book page display part.
 html,css,bootstrap and Jinja2
 
 ### Contents of my page:
-1.It has a navigation bar to navigate to different pages 
+1. It has a navigation bar to navigate to different pages 
 2. It shows the book details in the form of a table which displays isbn,title,author and year of  publish
-3.It asks user for a rating along with review in a input box if not given previously.
-4.Displays the 
-    a.Email id of the user who gave the rating and review
-    b.Star rating given by the user 
-    c.Review of the book given by the user
+3. It asks user for a rating along with review in a input box if not given previously.
+4. Displays the 
+*     Email id of the user who gave the rating and review
+*     Star rating given by the user 
+*     Review of the book given by the user
 These reviews will printed in an order of time sorted based on the time stamp taken
 
 ### Testing
