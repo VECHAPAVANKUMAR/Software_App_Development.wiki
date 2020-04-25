@@ -30,7 +30,7 @@
 
 ### Book Page UI
 
-     After getting all the books then I am sending it to another vweb page named Book Page where all these books will be displayed in the form of cards. Where each card consists information like book title and a button named review. On clicking review button user will be able to see as well as read the reviews for that book. 
+     After getting all the books then I am sending it to another web page named Book Page where all these books will be displayed in the form of cards. Where each card consists information like book title and a button named review. On clicking review button user will be able to see as well as read the reviews for that book. 
      
     The table on which I perform query is books table.
 
