@@ -13,7 +13,7 @@ HTML,CSS,BOOTSTRAP,PYTHON FLASK
 
 ## Ways to test:
 unit testing
-print
+, flash 
 
 ## How can the reviewer verify the functionality:
 Once you login, you can see a search page,where you search for books. Once you type a keyword, a page with all the search result will be displayed . Once you select a book, a book page will be displayed along with previous reviews and a facility for giving rating and comments.
